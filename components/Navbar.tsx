@@ -70,7 +70,7 @@ const Navbar = () => {
 
           {/* Desktop Navigation */}
           <div className={`hidden lg:flex items-center gap-8 font-extrabold transition-colors duration-700 ${isScrolled ? 'text-primary' : 'text-white/90'}`}>
-            {['Services', 'Why Us', 'Reviews', 'FAQ'].map((item) => (
+            {['Services', 'Why Us', 'Testimonials', 'FAQ'].map((item) => (
               <motion.a
                 key={item}
                 href={`#${item.toLowerCase().replace(' ', '-')}`}
@@ -128,7 +128,7 @@ const Navbar = () => {
               </button>
 
               <div className="flex flex-col gap-8 text-center py-6">
-                {['Services', 'Why Us', 'Reviews', 'FAQ'].map((item, i) => (
+                {['Services', 'Why Us', 'Testimonials', 'FAQ'].map((item, i) => (
                   <motion.a
                     key={item}
                     initial={{ opacity: 0, scale: 0.9 }}

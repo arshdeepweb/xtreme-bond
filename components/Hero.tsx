@@ -7,7 +7,8 @@ import { CheckCircle2, Phone, ArrowRight, Star, Clock, Shield } from 'lucide-rea
 
 const Hero = () => {
   return (
-    <section className="relative flex-reverse-column bg-primary text-white pt-32 lg:pt-40 pb-64 lg:pb-96 overflow-hidden">
+    // revrese section on mobile devices
+    <section className="relative bg-primary text-white pt-32 lg:pt-40 pb-64 lg:pb-96 overflow-hidden">
       {/* Background elements */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <div className="absolute top-[-10%] right-[-10%] w-[60%] h-[60%] bg-accent/20 blur-[120px] rounded-full opacity-50"></div>
