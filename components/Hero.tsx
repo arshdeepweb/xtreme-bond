@@ -7,7 +7,6 @@ import { CheckCircle2, Phone, ArrowRight, Star, Clock, Shield } from 'lucide-rea
 
 const Hero = () => {
   return (
-    // revrese section on mobile devices
     <section className="relative bg-primary text-white pt-32 lg:pt-40 pb-64 lg:pb-96 overflow-hidden">
       {/* Background elements */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
@@ -85,7 +84,7 @@ const Hero = () => {
             />
             <video
               id="hero-video"
-              src="/videos/4109358-uhd_4096_2160_25fps.mp4"
+              src="https://res.cloudinary.com/dscevkncm/video/upload/v1773858674/4109358-uhd_4096_2160_25fps_egwlqk.mp4"
               autoPlay
               loop
               muted
