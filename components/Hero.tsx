@@ -96,11 +96,11 @@ const Hero = () => {
             {/* Play/Interaction Overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent flex items-center justify-center pointer-events-none z-40">
               <motion.div
-                animate={{ scale: [1, 1.1, 1] }}
-                transition={{ duration: 2, repeat: Infinity }}
-                className="w-12 h-12 lg:w-24 h-24 bg-white/10 backdrop-blur-xl rounded-full flex items-center justify-center border border-white/10 lg:border-white/20 shadow-2xl"
+                animate={{ scale: [1, 1.1, 1], opacity: [0.3, 0.6, 0.3] }}
+                transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+                className="w-16 h-16 lg:w-24 lg:h-24 bg-white/10 backdrop-blur-xl rounded-full flex items-center justify-center border border-white/20 shadow-2xl relative"
               >
-                <div className="w-0 h-0 border-t-[8px] lg:border-t-[12px] border-t-transparent border-l-[14px] lg:border-l-[20px] border-l-white border-b-[8px] lg:border-b-[12px] border-b-transparent ml-1 lg:ml-2 opacity-30 lg:opacity-50"></div>
+                <div className="w-0 h-0 border-t-[10px] lg:border-t-[15px] border-t-transparent border-l-[16px] lg:border-l-[24px] border-l-white border-b-[10px] lg:border-b-[15px] border-b-transparent ml-1 lg:ml-2"></div>
               </motion.div>
             </div>
           </div>
